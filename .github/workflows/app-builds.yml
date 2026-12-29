@@ -26,6 +26,7 @@ env:
   SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
   CURL_HOME: /tmp/.curl
   EXTRA_HEADERS: ${{ secrets.EXTRA_HEADERS }}
+  SENTRY_DISABLE_AUTO_UPLOAD: "true"
 
 jobs:
   check-skip:
